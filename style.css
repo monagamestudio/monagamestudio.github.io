@@ -1,0 +1,114 @@
+/* Trang pháp lý của Mona Game Studio — dễ đọc trên điện thoại, tông màu giấy/gỗ như trong game */
+:root {
+  --paper: #fbf5ea;
+  --card: #ffffff;
+  --ink: #3b2414;
+  --muted: #7a6656;
+  --line: #ead6b4;
+  --accent: #e0600c;
+  --wood: #5a3a22;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+header.top {
+  background: var(--wood);
+  color: #fff;
+  padding: 14px 20px;
+}
+
+header.top .inner,
+main {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+header.top .inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+header.top .brand {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: .2px;
+}
+
+nav.lang a {
+  color: #fff;
+  opacity: .85;
+  text-decoration: none;
+  margin-left: 14px;
+  font-size: 14px;
+}
+
+nav.lang a:hover { opacity: 1; text-decoration: underline; }
+
+main { padding: 28px 20px 64px; }
+
+section.doc {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 8px 28px 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 0 var(--line);
+}
+
+h1 { font-size: 26px; line-height: 1.3; margin: 24px 0 4px; }
+h2 { font-size: 19px; margin: 30px 0 8px; padding-top: 18px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 18px 0 6px; }
+
+p.meta { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+
+a { color: var(--accent); }
+
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
+
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 10px 0; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { background: var(--paper); font-weight: 600; }
+
+.note {
+  background: #fff4e6;
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 16px 0;
+}
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 18px; }
+.cards a {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 2px 0 var(--line);
+}
+.cards a strong { display: block; font-size: 17px; margin-bottom: 4px; }
+.cards a span { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+.cards a:hover { border-color: var(--accent); }
+
+footer { color: var(--muted); font-size: 13px; text-align: center; padding: 0 20px 40px; }
+
+@media (max-width: 520px) {
+  section.doc { padding: 4px 18px 22px; border-radius: 12px; }
+  h1 { font-size: 23px; }
+}
