@@ -21,6 +21,6 @@ tim-do-vat/
 
 ## Khi nào phải sửa chính sách
 
-- Đổi email hỗ trợ: thay `monagamestudio.support@gmail.com` trong mọi file HTML.
+- Đổi email hỗ trợ: thay `monagamestudiosupport@gmail.com` trong mọi file HTML.
 - Game thêm quảng cáo, thống kê, đăng nhập Google/Apple hoặc mua hàng thật: cập nhật mục 1 và 3 của `privacy.html` **trước khi** phát hành bản đó, đổi ngày "Cập nhật lần cuối", khai báo lại Data safety / App Privacy trên store.
 - Nội dung soạn theo thực tế game; nên nhờ người có chuyên môn pháp lý xem lại trước khi phát hành chính thức.
