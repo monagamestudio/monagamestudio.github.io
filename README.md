@@ -6,6 +6,8 @@ Trang web của Mona Game Studio (GitHub Pages): hỗ trợ, chính sách quyề
 ```
 index.html            trang studio: danh sách game + email liên hệ
 style.css             định dạng chung cho mọi trang
+home.css              định dạng riêng của trang chủ (ảnh nền, logo, thẻ game)
+assets/               logo, ảnh nền, biểu tượng game
 tim-do-vat/
   index.html          trang của game
   privacy.html        chính sách quyền riêng tư (Việt + Anh)
@@ -17,7 +19,7 @@ tim-do-vat/
 
 1. Chép thư mục `tim-do-vat/` thành thư mục mới (tên không dấu, vd. `game-moi/`).
 2. Sửa tên game và phần dữ liệu thu thập trong `privacy.html` cho đúng game đó.
-3. Thêm một thẻ vào danh sách game trong `index.html` ở gốc.
+3. Thêm một thẻ vào danh sách game trong `index.html` ở gốc, kèm biểu tượng 216×216 trong `assets/`.
 
 ## Khi nào phải sửa chính sách
 

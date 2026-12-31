@@ -1,0 +1,21 @@
+/* Riêng trang chủ: ảnh nền làng quê, logo và thẻ game có biểu tượng */
+.hero { position: relative; height: clamp(560px, 56vw, 860px); overflow: hidden; background: #fbf1da; }
+.hero .scene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.hero .intro { position: relative; max-width: 1180px; margin: 0 auto; padding: clamp(24px, 4vw, 56px) 24px 0; }
+.hero h1 { margin: 0 0 16px; }
+.hero h1 img { display: block; width: clamp(230px, 32vw, 400px); height: auto; }
+.hero p { margin: 0 0 6px; max-width: 27em; font-size: 16px; line-height: 1.45; }
+
+main.home { max-width: 1000px; }
+.home a { color: #3f6b39; }
+.home h2 { border: 0; padding: 0; margin: 36px 0 8px; font-size: 22px; }
+.home h2:first-child { margin-top: 8px; }
+.home .cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.home .cards a { display: grid; grid-template-columns: 72px 1fr; gap: 0 16px; align-items: center; }
+.home .cards img { grid-row: span 2; width: 72px; height: 72px; border-radius: 16px; }
+.home .cards a:hover { border-color: #55804a; }
+
+@media (max-width: 700px) {
+  .hero { height: 660px; }
+  .hero .scene { top: 32%; height: 68%; object-position: 70% 100%; }
+}
