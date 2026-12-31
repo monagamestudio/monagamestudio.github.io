@@ -1,0 +1,30 @@
+/* Trang giới thiệu từng game: tranh nền phía trên, bảng nội dung nằm đè lên mép tranh */
+.scene { overflow: hidden; }
+.scene.home-evening img { display: block; width: 100%; height: clamp(360px, 47.5vw, 700px); object-fit: cover; object-position: 50% 100%; }
+/* Màn hình rộng tới đâu hiện thêm tranh tới đó; tranh ẩn thì không tải (loading=lazy) */
+.scene.journey { display: flex; gap: 5px; height: clamp(400px, 38vw, 560px); background: #fff4dc; }
+.scene.journey img { flex: 1 1 0; min-width: 0; height: 100%; object-fit: cover; object-position: 50% 70%; }
+@media (max-width: 1819px) { .scene.journey img:nth-child(n+6) { display: none; } }
+@media (max-width: 1519px) { .scene.journey img:nth-child(n+5) { display: none; } }
+@media (max-width: 1214px) { .scene.journey img:nth-child(n+4) { display: none; } }
+@media (max-width: 909px) { .scene.journey img:nth-child(n+3) { display: none; } }
+@media (max-width: 604px) { .scene.journey img:nth-child(n+2) { display: none; } }
+
+main.game-panel {
+  position: relative;
+  max-width: 860px;
+  margin: -84px auto 40px;
+  padding: 24px 32px 34px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(59, 36, 20, .18);
+}
+.game-panel h1.game { margin: 0 0 14px; font-size: 30px; }
+.game-panel .cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.game-panel .cards a:hover { border-color: #55804a; }
+
+body.evening { background: #356f49; }
+body.evening footer { color: #fff4dc; }
+
+@media (max-width: 900px) { main.game-panel { margin: -56px 14px 32px; padding: 20px 18px 24px; border-radius: 20px; } }

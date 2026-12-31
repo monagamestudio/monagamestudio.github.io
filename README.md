@@ -7,6 +7,7 @@ Trang web của Mona Game Studio (GitHub Pages): hỗ trợ, chính sách quyề
 index.html            trang studio: danh sách game + email liên hệ
 style.css             định dạng chung cho mọi trang
 home.css              định dạng riêng của trang chủ (ảnh nền, logo, thẻ game)
+game.css              trang giới thiệu từng game (tranh nền + bảng nội dung)
 assets/               logo, ảnh nền, biểu tượng game
 tim-do-vat/
   index.html          trang của game
