@@ -8,6 +8,7 @@ index.html            trang studio: danh sách game + email liên hệ
 style.css             định dạng chung cho mọi trang
 home.css              định dạng riêng của trang chủ (ảnh nền, logo, thẻ game)
 game.css              trang giới thiệu từng game (tranh nền + bảng nội dung)
+legal.css             nền mờ cho trang chính sách, điều khoản, xoá tài khoản
 assets/               logo, ảnh nền, biểu tượng game
 tim-do-vat/
   index.html          trang của game

@@ -1,0 +1,19 @@
+/* Trang chính sách, điều khoản, xoá tài khoản: tranh mờ đứng yên phía sau, chữ vẫn nằm trên thẻ trắng */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("assets/nen-lang-que.svg") 50% 100% / cover no-repeat;
+  opacity: .42;
+}
+body.ve-nha::before { background-image: url("assets/nen-ve-nha.svg"); opacity: .34; }
+main { padding-top: 40px; padding-bottom: 40px; }
+section.doc { box-shadow: 0 6px 22px rgba(59, 36, 20, .10); }
+footer { width: fit-content; margin: 0 auto 32px; padding: 6px 16px; border-radius: 99px; background: var(--paper); color: var(--ink); }
+
+@media (max-width: 700px) {
+  body::before { background-position: 70% 100%; }
+  body.ve-nha::before { background-position: 50% 100%; }
+}
+@media print { body::before { display: none; } }
