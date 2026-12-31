@@ -15,6 +15,7 @@ tim-do-vat/
   privacy.html        chính sách quyền riêng tư (Việt + Anh)
   terms.html          điều khoản sử dụng
   delete-account.html cách xoá tài khoản (link cho Google Play → Data safety)
+ve-nha/               như trên; chính sách và trang xoá tài khoản có thêm tiếng Hàn
 ```
 
 ## Thêm game mới
